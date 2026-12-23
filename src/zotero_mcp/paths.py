@@ -71,8 +71,10 @@ def normalize_host_path(
             posix_rest = rest.replace("\\", "/").lstrip("/")
             return Path(f"/mnt/{drive.lower()}") / posix_rest
         if use_win:
-            return Path(f"{drive.upper()}:\\{rest.replace('/', '\\')}")
-        return Path(f"{drive.upper()}:/{rest.replace('\\', '/')}")
+            win_rest = rest.replace("/", "\\")
+            return Path(f"{drive.upper()}:\\{win_rest}")
+        posix_rest = rest.replace("\\", "/")
+        return Path(f"{drive.upper()}:/{posix_rest}")
 
     return Path(raw).expanduser()
 

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zotero-live-mcp"
+version = "0.2.0"
+description = "Local-first, read-only Zotero MCP server and CLI with cross-platform linked-attachment resolution, page-window PDF reading, and WarpBeam source/1 export"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "LICENSE.upstream"]
+keywords = ["zotero", "mcp", "codex", "pdf", "research", "warpbeam"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mcp>=2.0,<3",
+    "pydantic>=2",
+    "python-dotenv>=1",
+    "httpx>=0.27",
+    "pyzotero>=1.13.4,<2",
+]
+
+[project.urls]
+Homepage = "https://github.com/RIVER233/zotero-live-mcp"
+Repository = "https://github.com/RIVER233/zotero-live-mcp"
+Issues = "https://github.com/RIVER233/zotero-live-mcp/issues"
+
+[project.optional-dependencies]
+pdf = ["PyMuPDF>=1.24"]
+test = ["pytest>=8", "PyMuPDF>=1.24"]
+
+[project.scripts]
+zotero-live-mcp = "zotero_mcp.cli:main"
+zotero-mcp = "zotero_mcp.cli:main"
+zotero-query = "zotero_mcp.query:main"
+
+[tool.setuptools]
+packages = ["zotero_mcp"]
+package-dir = {"" = "src"}

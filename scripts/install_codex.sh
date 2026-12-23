@@ -3,12 +3,12 @@
 # Usage:
 #   ./scripts/install_codex.sh                  # install from local checkout or GitHub tag
 #   ./scripts/install_codex.sh --dry-run        # preview Codex config.toml change without writing
-#   ./scripts/install_codex.sh --ref v0.2.0     # install a specific Git tag/branch
+#   ./scripts/install_codex.sh --ref v0.2.1     # install a specific Git tag/branch
 #   ./scripts/install_codex.sh --wheel file.whl # install from a downloaded release wheel
 set -euo pipefail
 
 REPO_URL="${ZOTERO_LIVE_MCP_REPO:-https://github.com/RIVER233/zotero-live-mcp.git}"
-REF="${ZOTERO_LIVE_MCP_REF:-v0.2.0}"
+REF="${ZOTERO_LIVE_MCP_REF:-v0.2.1}"
 INSTALL_HOME="${ZOTERO_LIVE_MCP_HOME:-$HOME/.zotero-live-mcp}"
 WHEEL_PATH=""
 DRY_RUN=0

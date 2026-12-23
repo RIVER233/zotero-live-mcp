@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zotero-live-mcp"
-version = "0.2.0"
+version = "0.2.1"
 description = "Local-first, read-only Zotero MCP server and CLI with cross-platform linked-attachment resolution, page-window PDF reading, and WarpBeam source/1 export"
 requires-python = ">=3.11"
 readme = "README.md"

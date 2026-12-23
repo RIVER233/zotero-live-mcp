@@ -2,11 +2,11 @@
 # Usage:
 #   .\scripts\install_codex.ps1
 #   .\scripts\install_codex.ps1 -DryRun
-#   .\scripts\install_codex.ps1 -Ref v0.2.0
-#   .\scripts\install_codex.ps1 -Wheel .\zotero_live_mcp-0.2.0-py3-none-any.whl
+#   .\scripts\install_codex.ps1 -Ref v0.2.1
+#   .\scripts\install_codex.ps1 -Wheel .\zotero_live_mcp-0.2.1-py3-none-any.whl
 [CmdletBinding()]
 param(
-    [string]$Ref = "v0.2.0",
+    [string]$Ref = "v0.2.1",
     [string]$InstallHome = (Join-Path $HOME ".zotero-live-mcp"),
     [string]$Wheel = "",
     [string]$ServerName = "zotero-live",

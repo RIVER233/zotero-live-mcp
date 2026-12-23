@@ -16,29 +16,29 @@ Requires Python 3.11–3.13.
 
 ### Option A · Paste one prompt into Codex (Agent deployment)
 
-> Install `https://github.com/RIVER233/zotero-live-mcp` (tag `v0.2.0`) into a dedicated Python 3.11–3.13 virtual environment at `~/.zotero-live-mcp/venv` (outside my current workspace) with `.[pdf]`, run `zotero-live-mcp doctor` to inspect my Zotero library and linked attachments, register it in Codex with `zotero-live-mcp setup codex`, and report the available read-only tools. Keep it 100% local (do not configure Zotero Web API credentials).
+> Install `https://github.com/RIVER233/zotero-live-mcp` (tag `v0.2.1`) into a dedicated Python 3.11–3.13 virtual environment at `~/.zotero-live-mcp/venv` (outside my current workspace) with `.[pdf]`, run `zotero-live-mcp doctor` to inspect my Zotero library and linked attachments, register it in Codex with `zotero-live-mcp setup codex`, and report the available read-only tools. Keep it 100% local (do not configure Zotero Web API credentials).
 
 ### Option B · One-line terminal install
 
 **Linux / macOS / WSL:**
 
 ```bash
-git clone --depth 1 --branch v0.2.0 https://github.com/RIVER233/zotero-live-mcp.git ~/.zotero-live-mcp/src && bash ~/.zotero-live-mcp/src/scripts/install_codex.sh
+git clone --depth 1 --branch v0.2.1 https://github.com/RIVER233/zotero-live-mcp.git ~/.zotero-live-mcp/src && bash ~/.zotero-live-mcp/src/scripts/install_codex.sh
 ```
 
 **Windows PowerShell:**
 
 ```powershell
-git clone --depth 1 --branch v0.2.0 https://github.com/RIVER233/zotero-live-mcp.git "$HOME\.zotero-live-mcp\src"; & "$HOME\.zotero-live-mcp\src\scripts\install_codex.ps1"
+git clone --depth 1 --branch v0.2.1 https://github.com/RIVER233/zotero-live-mcp.git "$HOME\.zotero-live-mcp\src"; & "$HOME\.zotero-live-mcp\src\scripts\install_codex.ps1"
 ```
 
 ### Option C · Manual / Release Wheel install
 
-Download `zotero_live_mcp-0.2.0-py3-none-any.whl` and `SHA256SUMS.txt` from the [v0.2.0 Release](https://github.com/RIVER233/zotero-live-mcp/releases/tag/v0.2.0) (or install directly from Git):
+Download `zotero_live_mcp-0.2.1-py3-none-any.whl` and `SHA256SUMS.txt` from the [v0.2.1 Release](https://github.com/RIVER233/zotero-live-mcp/releases/tag/v0.2.1) (or install directly from Git):
 
 ```bash
 python3 -m venv ~/.zotero-live-mcp/venv
-~/.zotero-live-mcp/venv/bin/python -m pip install "zotero-live-mcp[pdf] @ git+https://github.com/RIVER233/zotero-live-mcp.git@v0.2.0"
+~/.zotero-live-mcp/venv/bin/python -m pip install "zotero-live-mcp[pdf] @ git+https://github.com/RIVER233/zotero-live-mcp.git@v0.2.1"
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp doctor
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp setup codex --dry-run
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp setup codex

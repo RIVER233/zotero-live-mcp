@@ -18,29 +18,29 @@
 
 直接把下面这段提示词复制给 Codex：
 
-> 请帮我安装 `https://github.com/RIVER233/zotero-live-mcp`（标签 `v0.2.0`）到独立的 Python 3.11–3.13 虚拟环境 `~/.zotero-live-mcp/venv`（带 `[pdf]` 扩展，不要放在当前项目目录内），运行 `zotero-live-mcp doctor` 检查我的 Zotero 文献库与链接附件路径，用 `zotero-live-mcp setup codex` 完成 Codex 配置注册，并回报可用的只读工具列表。保持纯本地运行（不要配置 Zotero Web API 密钥）。
+> 请帮我安装 `https://github.com/RIVER233/zotero-live-mcp`（标签 `v0.2.1`）到独立的 Python 3.11–3.13 虚拟环境 `~/.zotero-live-mcp/venv`（带 `[pdf]` 扩展，不要放在当前项目目录内），运行 `zotero-live-mcp doctor` 检查我的 Zotero 文献库与链接附件路径，用 `zotero-live-mcp setup codex` 完成 Codex 配置注册，并回报可用的只读工具列表。保持纯本地运行（不要配置 Zotero Web API 密钥）。
 
 ### 方式二：终端一行命令安装
 
 **Linux / macOS / WSL：**
 
 ```bash
-git clone --depth 1 --branch v0.2.0 https://github.com/RIVER233/zotero-live-mcp.git ~/.zotero-live-mcp/src && bash ~/.zotero-live-mcp/src/scripts/install_codex.sh
+git clone --depth 1 --branch v0.2.1 https://github.com/RIVER233/zotero-live-mcp.git ~/.zotero-live-mcp/src && bash ~/.zotero-live-mcp/src/scripts/install_codex.sh
 ```
 
 **Windows PowerShell：**
 
 ```powershell
-git clone --depth 1 --branch v0.2.0 https://github.com/RIVER233/zotero-live-mcp.git "$HOME\.zotero-live-mcp\src"; & "$HOME\.zotero-live-mcp\src\scripts\install_codex.ps1"
+git clone --depth 1 --branch v0.2.1 https://github.com/RIVER233/zotero-live-mcp.git "$HOME\.zotero-live-mcp\src"; & "$HOME\.zotero-live-mcp\src\scripts\install_codex.ps1"
 ```
 
 ### 方式三：手动 / Release 发行包安装
 
-从 [v0.2.0 Release](https://github.com/RIVER233/zotero-live-mcp/releases/tag/v0.2.0) 下载 `zotero_live_mcp-0.2.0-py3-none-any.whl` 与 `SHA256SUMS.txt`（或直接从 Git 标签安装）：
+从 [v0.2.1 Release](https://github.com/RIVER233/zotero-live-mcp/releases/tag/v0.2.1) 下载 `zotero_live_mcp-0.2.1-py3-none-any.whl` 与 `SHA256SUMS.txt`（或直接从 Git 标签安装）：
 
 ```bash
 python3 -m venv ~/.zotero-live-mcp/venv
-~/.zotero-live-mcp/venv/bin/python -m pip install "zotero-live-mcp[pdf] @ git+https://github.com/RIVER233/zotero-live-mcp.git@v0.2.0"
+~/.zotero-live-mcp/venv/bin/python -m pip install "zotero-live-mcp[pdf] @ git+https://github.com/RIVER233/zotero-live-mcp.git@v0.2.1"
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp doctor
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp setup codex --dry-run
 ~/.zotero-live-mcp/venv/bin/zotero-live-mcp setup codex
